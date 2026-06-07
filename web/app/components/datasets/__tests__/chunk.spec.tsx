@@ -11,8 +11,8 @@ vi.mock('../../base/icons/src/public/knowledge', () => ({
 
 function createQA(overrides: Partial<QA> = {}): QA {
   return {
-    question: 'What is Dify?',
-    answer: 'Dify is an open-source LLM app development platform.',
+    question: 'What is VDX Agent?',
+    answer: 'VDX Agent is an LLM app development platform.',
     ...overrides,
   }
 }

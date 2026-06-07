@@ -372,10 +372,9 @@ services:
 
   # Frontend web application.
   web:
-    image: test-image
-    # build:
-    #   context: ..
-    #   dockerfile: web/Dockerfile
+    build:
+      context: ..
+      dockerfile: web/Dockerfile
     restart: always
     env_file:
       - path: ./envs/core-services/web.env
